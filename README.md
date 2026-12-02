@@ -1,2 +1,1 @@
 # EchoPulse-ESG
-Assure Rig 
